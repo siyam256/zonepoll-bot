@@ -17,7 +17,7 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, B
 # --- CONFIGURATION ---
 
 # ⚠️ Replace with your actual Telegram Bot Token
-TELEGRAM_BOT_TOKEN = "8319045252:AAGwcG3x0npdytFLJFfomq8J7qdU749lX3I"
+TELEGRAM_BOT_TOKEN = "7583255327:AAFc6ZouxrV7E3BKUJTkQD7ScmqMt8I5ejo"
 
 # --- USER ACCESS CONTROL CONFIG ---
 ADMIN_ID = 7145991193  # Default Admin User ID
